@@ -326,7 +326,7 @@ models <- list(
   lm_aoa_3_1_sem  = lm_aoa_3_1_sem,
   lm_aoa_3_2_sem  = lm_aoa_3_2_sem
 )
-for (model in models) {
+for (model in models_t) {
   print(vif(model))
 }
 models_t <- list(  lm_zipf_3_1_lex     = lm_zipf_3_1t,
